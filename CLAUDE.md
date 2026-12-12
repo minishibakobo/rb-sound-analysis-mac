@@ -72,9 +72,9 @@ t-wada style RED → GREEN → REFACTOR independent commits. test-unit. Tests ca
 
 ## Related projects
 
-- `~/dev/src/github.com/bash0C7/swift_gem` — scaffold/Mkmf framework
-- `~/dev/src/github.com/bash0C7/rb-vision-mac` — sibling built on the same scaffold
-- `~/dev/src/github.com/bash0C7/rb-speech-mac` — sibling file-based audio gem (Speech framework, TCC-restricted)
+- `~/dev/src/github.com/minishibakobo/swift_gem` — scaffold/Mkmf framework
+- `~/dev/src/github.com/minishibakobo/rb-vision-mac` — sibling built on the same scaffold
+- `~/dev/src/github.com/minishibakobo/rb-speech-mac` — sibling file-based audio gem (Speech framework, TCC-restricted)
 
 ## Environment requirements
 
