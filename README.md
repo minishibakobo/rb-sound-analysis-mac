@@ -13,7 +13,7 @@ Ruby binding for Apple's Sound Analysis framework on macOS / Apple Silicon. Clas
 Install from source:
 
 ```bash
-git clone https://github.com/bash0C7/rb-sound-analysis-mac.git
+git clone https://github.com/minishibakobo/rb-sound-analysis-mac.git
 cd rb-sound-analysis-mac
 bundle install
 bundle exec rake compile
